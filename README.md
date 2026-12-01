@@ -27,4 +27,4 @@ Aplicativo Android de tela única para gerenciar uma lista de compras. O usuári
 ## Aluno
 
 - **Nome:** Assucena Costa Belarmino dos Reis
-- **Turma:** 2° Periodo Informatica
+- **Turma:** 3° Periodo Informatica
